@@ -2,7 +2,7 @@
  "ig_user_id": "17841461763628964",
  "per_day": {
   "normal": 10,
-  "trial": 40
+  "trial": 10
  },
  "window": {
   "start": 420,
@@ -179,21 +179,6 @@
  },
  "items": [
   {
-   "id": "r001",
-   "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261211/r001.mp4",
-   "caption": "1 for ₹2,999 3 for ₹8,997\n\nWhere's the discount? 😤\n\nComment WONDER and we'll DM you the link 👇\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\nWhatsApp +91 63666 62474\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: r001",
-   "audio": {
-    "query": "upbeat",
-    "fallback_queries": [
-     "phonk slowed",
-     "lofi"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
    "id": "r009",
    "kind": "normal",
    "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261211/r009.mp4",
@@ -233,51 +218,6 @@
     "fallback_queries": [
      "phonk slowed",
      "lofi"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "r002",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261211/r002.mp4",
-   "caption": "1 for ₹1,899 2 for ₹3,798\n\nGreat deal, right? 😏\n\nComment DREAM and we'll DM you the link 👇\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\nWhatsApp +91 63666 62474\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: r002",
-   "audio": {
-    "query": "piano",
-    "fallback_queries": [
-     "lofi",
-     "dreamy"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "r010",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261211/r010.mp4",
-   "caption": "Bangalore rent. Boring room.\n\nRelate? 👇\n\nComment DREAM and we'll DM you the link 👇\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\nWhatsApp +91 63666 62474\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: r010",
-   "audio": {
-    "query": "dreamy",
-    "fallback_queries": [
-     "lofi",
-     "piano"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "r018",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261211/r018.mp4",
-   "caption": "Kolkata wale samjhenge\n\nKolkata, haan ya na? 👇\n\nComment DREAM and we'll DM you the link 👇\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\nWhatsApp +91 63666 62474\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: r018",
-   "audio": {
-    "query": "lofi",
-    "fallback_queries": [
-     "dreamy",
-     "piano"
     ]
    },
    "has_vo": false,

@@ -13,6 +13,7 @@ Every caption ends with "ref: <id>", so what is already posted is read back from
 Guards: hard-coded IG id; at most one post per call; >= min_gap minutes since the last post; per-kind daily cap;
 never posts a silent reel; trial_params for trials; is_ai_generated for voice-clone reels;
 publish failure after a FINISHED container -> re-check Instagram, report UNCERTAIN, never blind retry.
+Meta trial-reel cap (subcode 2207078) -> 'TRIAL LIMIT' line, then a due feed reel is tried in the same call.
 Usage: post_cloud.py [--dry-run | --check]
 """
 import datetime as dt, json, random, re, subprocess, sys, time, urllib.parse
@@ -133,6 +134,8 @@ def publish(item, pool):
             time.sleep(60)
             if any(ref_of(m.get("caption")) == item["id"] for m in recent_media(20)):
                 return f"POSTED {item['id']} (publish call errored but the reel is live)"
+            if item["kind"] == "trial" and "2207078" in str(e):   # Meta's trial-reel cap: certain failure, not posted
+                return f"TRIAL LIMIT {item['id']}: Meta trial-reel cap reached, not posted; trying a feed reel instead"
             return f"UNCERTAIN {item['id']}: publish failed after FINISHED container: {e}. Not retried."
         perma = call("GET", pub["id"], {"fields": "permalink"}).get("permalink")
         return f"POSTED {item['id']} {item['kind']} -> {perma} music='{title}'"
@@ -180,7 +183,10 @@ def main():
         item = cands[0]
         if DRY:
             print(f"DRY would post {item['id']} ({kind}); deficit {deficit}"); return
-        print(publish(item, q["music_pool"]))
+        res = publish(item, q["music_pool"])
+        print(res)
+        if res.startswith("TRIAL LIMIT"):
+            continue                                  # a capped trial must not block the feed reel that is also due
         left = {k: sum(1 for it in q["items"] if it["kind"] == k and it["id"] not in posted_refs) for k in ("normal", "trial")}
         if min(left.values()) <= 3:
             print(f"LOW RUNWAY: queue left normal {left['normal']} trial {left['trial']}")

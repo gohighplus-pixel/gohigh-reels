@@ -94,6 +94,11 @@ def pick_audio(item, pool):
     return out[:3]
 
 
+def blocked(e):
+    """Instagram says the account is restricted / flagged as spam (not a plain rate limit)."""
+    return bool(re.search(r'"code": 368|2207051|2207050|action is blocked|account (is|has been) restricted', str(e), re.I))
+
+
 def publish(item, pool):
     has_vo = bool(item.get("has_vo"))
     base = {"media_type": "REELS", "video_url": item["video_url"], "caption": item["caption"]}
@@ -116,6 +121,8 @@ def publish(item, pool):
         try:
             c = call("POST", f"{IG}/media", p)
         except Exception as e:
+            if blocked(e):
+                return f"ERROR BLOCKED {item['id']}: Instagram blocked the action: {e}"
             print(f"container error {item['id']} audio {aid}: {e}")
             continue
         cid = c["id"]
@@ -134,6 +141,8 @@ def publish(item, pool):
             time.sleep(60)
             if any(ref_of(m.get("caption")) == item["id"] for m in recent_media(20)):
                 return f"POSTED {item['id']} (publish call errored but the reel is live)"
+            if blocked(e):
+                return f"ERROR BLOCKED {item['id']}: Instagram blocked the action: {e}"
             if item["kind"] == "trial" and "2207078" in str(e):   # Meta's trial-reel cap: certain failure, not posted
                 return f"TRIAL LIMIT {item['id']}: Meta trial-reel cap reached, not posted; trying a feed reel instead"
             return f"UNCERTAIN {item['id']}: publish failed after FINISHED container: {e}. Not retried."
@@ -150,14 +159,20 @@ def main():
         lim = call("GET", f"{IG}/content_publishing_limit", {"fields": "config,quota_usage"})
         print("CHECK OK", u.get("username"), u.get("followers_count"), "followers;", json.dumps(lim.get("data"))[:200])
         return
+    if q.get("halt"):
+        print("HALTED by the loop: " + str(q["halt"])[:200]); return
     now = dt.datetime.now(IST)
+    if q.get("exported_at") and now.hour in (9, 18) and now.minute < 15:      # two reminders a day, not seventeen
+        old = (now - dt.datetime.fromisoformat(q["exported_at"])).total_seconds() / 3600
+        if old > 26:
+            print(f"STALE QUEUE: the Mac has not updated the reel list for {old:.0f} h")
     day = now.strftime("%Y-%m-%d")
     minute = now.hour * 60 + now.minute
     slots = day_slots(q["per_day"], q["window"], day)
     media = recent_media(80)
     posted_refs = {ref_of(m.get("caption")) for m in media} - {None}
     today = [m for m in media if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).astimezone(IST).strftime("%Y-%m-%d") == day]
-    kind_of = {it["id"]: it["kind"] for it in q["items"]}
+    kind_of = {**q.get("posted_kinds", {}), **{it["id"]: it["kind"] for it in q["items"]}}
     done = {"normal": 0, "trial": 0}
     for m in today:
         k = kind_of.get(ref_of(m.get("caption")) or "")

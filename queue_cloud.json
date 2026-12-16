@@ -179,12 +179,12 @@
  },
  "items": [
   {
-   "id": "v003",
+   "id": "v101",
    "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v003.mp4",
-   "caption": "Mum said waste of money. Then this happened 😂\n\nWould your mum take it too? 👇\n\n(The characters are made up. The lights are real.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v003",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v101.mp4",
+   "caption": "5 minute ke liye aaye the dost 😅\n\nAisa dost kaun hai? Tag karo 👇\n\n(Kahani banayi hui hai. Lights asli hain.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v101",
    "audio": {
-    "query": "hindi",
+    "query": "phonk slowed",
     "fallback_queries": [
      "lofi",
      "upbeat"
@@ -209,12 +209,12 @@
    "ai_label": false
   },
   {
-   "id": "v001",
+   "id": "v102",
    "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v001.mp4",
-   "caption": "His friends stopped coming over. One plug fixed it 🎮\n\nWhose room needs this? Send it to them 👇\n\n(The characters are made up. The lights are real.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v001",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v102.mp4",
+   "caption": "Makaan maalik bole: ek bhi keel nahi 😌\n\nRent pe rehte ho? Save karo 👇\n\n(Kahani banayi hui hai. Lights asli hain.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v102",
    "audio": {
-    "query": "phonk slowed",
+    "query": "hindi",
     "fallback_queries": [
      "lofi",
      "upbeat"
@@ -224,44 +224,14 @@
    "ai_label": true
   },
   {
-   "id": "s031",
+   "id": "s005",
    "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s031-v2.mp4",
-   "caption": "He couldn't stop at the desk 😂\n\nDesk, wall or bed? 👇\n\n🎥 Opening clip: @navyamgoyalvlogs\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s031",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s005-v2.mp4",
+   "caption": "2 AM. Lights still on 🎮\n\nWhat's your game colour? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s005",
    "audio": {
-    "query": "upbeat",
+    "query": "phonk slowed",
     "fallback_queries": [
      "lofi",
-     "piano"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "v006",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v006.mp4",
-   "caption": "Match night. Nobody watched the match 😂\n\nWho always hosts? Tag them 👇\n\n(The characters are made up. The lights are real.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v006",
-   "audio": {
-    "query": "upbeat",
-    "fallback_queries": [
-     "lofi",
-     "piano"
-    ]
-   },
-   "has_vo": true,
-   "ai_label": true
-  },
-  {
-   "id": "b014",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/b014-v2.mp4",
-   "caption": "Ek strip, itne rang? 🌈\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b014",
-   "audio": {
-    "query": "lofi",
-    "fallback_queries": [
-     "acoustic",
      "upbeat"
     ]
    },
@@ -284,12 +254,42 @@
    "ai_label": true
   },
   {
-   "id": "s006",
+   "id": "b014",
    "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s006-v2.mp4",
-   "caption": "Dost aaye the 5 minute ke liye 😅\n\nAisa dost kaun hai? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s006",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/b014-v2.mp4",
+   "caption": "Ek strip, itne rang? 🌈\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b014",
+   "audio": {
+    "query": "lofi",
+    "fallback_queries": [
+     "acoustic",
+     "upbeat"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
+  },
+  {
+   "id": "v103",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/v103.mp4",
+   "caption": "Mummy boli: ye light wapas karo 😂\n\nAapki mummy kya bolti? 👇\n\n(Kahani banayi hui hai. Lights asli hain.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v103",
    "audio": {
     "query": "hindi",
+    "fallback_queries": [
+     "lofi",
+     "upbeat"
+    ]
+   },
+   "has_vo": true,
+   "ai_label": true
+  },
+  {
+   "id": "s034",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s034-v2.mp4",
+   "caption": "He loved that desk. Then fixed his own 🎮\n\nClean or colourful? 👇\n\n🎥 Opening clip: @mo.xperience\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s034",
+   "audio": {
+    "query": "phonk slowed",
     "fallback_queries": [
      "lofi",
      "upbeat"
@@ -299,9 +299,8 @@
    "ai_label": false
   }
  ],
- "exported_at": "2026-12-16T08:30:29.844228+00:00",
+ "exported_at": "2026-12-16T09:56:13.764398+00:00",
  "posted_kinds": {
-  "p08": "normal",
   "c001": "normal",
   "c005": "trial",
   "c002": "normal",
@@ -380,6 +379,7 @@
   "s001": "normal",
   "s028": "trial",
   "b030": "trial",
-  "s016": "trial"
+  "s016": "trial",
+  "v003": "normal"
  }
 }

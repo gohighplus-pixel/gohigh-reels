@@ -179,30 +179,45 @@
  },
  "items": [
   {
-   "id": "v201",
+   "id": "s021",
    "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261220/v201.mp4",
-   "caption": "Her living room had everything. Except a pulse 🫀\n\nWhich room in your house looks like this? 👇\n\n(The characters are made up. The lights are real.)\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: v201",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s021-v2.mp4",
+   "caption": "Har saal wahi ladi 😩\n\nLadi ya strip? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s021",
    "audio": {
-    "query": "suspense",
+    "query": "hindi",
     "fallback_queries": [
      "lofi",
      "upbeat"
     ]
    },
-   "has_vo": true,
-   "ai_label": true
+   "has_vo": false,
+   "ai_label": false
   },
   {
-   "id": "b043",
+   "id": "b046",
    "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261220/b043.mp4",
-   "caption": "Bina keel, kaise lagi? 🏠 Adhesive back, no drilling. Aap rent pe rehte ho?\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b043",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261221/b046.mp4",
+   "caption": "Mummy, aaj kaunsa rang? 🎨 GoHigh Dream RGB strip: rang phone app se, no wiring.\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b046",
    "audio": {
-    "query": "lofi",
+    "query": "hindi",
     "fallback_queries": [
-     "dreamy",
-     "hindi"
+     "lofi",
+     "acoustic"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
+  },
+  {
+   "id": "s017",
+   "kind": "normal",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261217/s017-v2.mp4",
+   "caption": "The neighbours have questions 👀\n\nBalcony lights: yes or no? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s017",
+   "audio": {
+    "query": "dreamy",
+    "fallback_queries": [
+     "lofi",
+     "upbeat"
     ]
    },
    "has_vo": false,
@@ -224,88 +239,68 @@
    "ai_label": false
   },
   {
-   "id": "s023",
-   "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s023-v2.mp4",
-   "caption": "Boring sofa. Phir ye hua 👀\n\nAapka sofa? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s023",
+   "id": "s004",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261217/s004-v2.mp4",
+   "caption": "Gamer ki mummy ka plot twist 😂\n\nAapki mummy kya bolti? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s004",
    "audio": {
-    "query": "upbeat",
+    "query": "hindi",
     "fallback_queries": [
      "lofi",
+     "upbeat"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
+  },
+  {
+   "id": "b032",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261217/b032.mp4",
+   "caption": "Raat 2 baje ki bhookh, thode mood ke saath. Kisko bhejoge?\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b032",
+   "audio": {
+    "query": "lofi",
+    "fallback_queries": [
+     "hindi",
+     "dreamy"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
+  },
+  {
+   "id": "s020",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s020-v2.mp4",
+   "caption": "Long day. Warm lights 🧡\n\nWarm or purple? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s020",
+   "audio": {
+    "query": "piano",
+    "fallback_queries": [
+     "lofi",
+     "upbeat"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
+  },
+  {
+   "id": "b036",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261217/b036.mp4",
+   "caption": "Bas ek aur, phir sona 😅 Kaun hai aisa? Bhejo usko\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b036",
+   "audio": {
+    "query": "lofi",
+    "fallback_queries": [
+     "dreamy",
      "piano"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "s030",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s030-v2.mp4",
-   "caption": "“Mujhe bhi chahiye” 😅\n\nKisko bhejoge? 👇\n\n🎥 Opening clip: @oxydoxytv\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s030",
-   "audio": {
-    "query": "hindi",
-    "fallback_queries": [
-     "lofi",
-     "upbeat"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "b044",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261220/b044.mp4",
-   "caption": "Kal exam hai, aur main desk ke rang badal raha hoon 😅 Kaun kaun aisa hai?\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: b044",
-   "audio": {
-    "query": "phonk slowed",
-    "fallback_queries": [
-     "upbeat",
-     "hindi"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "s006",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s006-v2.mp4",
-   "caption": "Dost aaye the 5 minute ke liye 😅\n\nAisa dost kaun hai? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s006",
-   "audio": {
-    "query": "hindi",
-    "fallback_queries": [
-     "lofi",
-     "upbeat"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
-   "id": "s032",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261216/s032-v2.mp4",
-   "caption": "Setup chhota. Gang badi 🎮\n\nGang ko tag karo 👇\n\n🎥 Opening clip: @sal.setup\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: s032",
-   "audio": {
-    "query": "hindi",
-    "fallback_queries": [
-     "lofi",
-     "upbeat"
     ]
    },
    "has_vo": false,
    "ai_label": false
   }
  ],
- "exported_at": "2026-12-20T15:34:27.544791+00:00",
+ "exported_at": "2026-12-21T15:32:12.538714+00:00",
  "posted_kinds": {
-  "c012": "trial",
-  "c022": "trial",
-  "c020": "normal",
-  "c023": "trial",
-  "c031": "trial",
   "c032": "trial",
   "c033": "trial",
   "c034": "trial",
@@ -380,6 +375,11 @@
   "v102": "normal",
   "b039": "trial",
   "s024": "trial",
-  "b038": "normal"
+  "b038": "normal",
+  "s030": "trial",
+  "v201": "normal",
+  "b044": "trial",
+  "b043": "normal",
+  "s006": "trial"
  }
 }

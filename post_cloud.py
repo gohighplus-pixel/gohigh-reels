@@ -168,7 +168,7 @@ def main():
             print(f"STALE QUEUE: the Mac has not updated the reel list for {old:.0f} h")
     day = now.strftime("%Y-%m-%d")
     minute = now.hour * 60 + now.minute
-    slots = day_slots(q.get("per_day_on", {}).get(day, q["per_day"]), q["window"], day)   # per_day_on: one-day exceptions the user asked for
+    slots = day_slots(q["per_day"], q["window"], day)
     media = recent_media(80)
     posted_refs = {ref_of(m.get("caption")) for m in media} - {None}
     today = [m for m in media if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).astimezone(IST).strftime("%Y-%m-%d") == day]

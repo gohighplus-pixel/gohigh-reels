@@ -1,18 +1,12 @@
 {
  "ig_user_id": "17841461763628964",
  "per_day": {
-  "normal": 2,
-  "trial": 2
- },
- "per_day_on": {
-  "2026-12-23": {
-   "normal": 3,
-   "trial": 3
-  }
+  "normal": 3,
+  "trial": 3
  },
  "window": {
   "start": 420,
-  "end": 1425,
+  "end": 1200,
   "min_gap": 12
  },
  "music_pool": {
@@ -380,7 +374,7 @@
    "ai_label": false
   }
  ],
- "exported_at": "2026-12-22T20:37:09.224623+00:00",
+ "exported_at": "2026-12-22T20:38:06.393008+00:00",
  "posted_kinds": {
   "c037": "trial",
   "c038": "trial",

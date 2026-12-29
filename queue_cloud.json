@@ -179,21 +179,6 @@
  },
  "items": [
   {
-   "id": "c112",
-   "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261227/c112.mp4",
-   "caption": "Itna hi karna hai? GoHigh Dream RGB strip ✨\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c112",
-   "audio": {
-    "query": "piano",
-    "fallback_queries": [
-     "lofi",
-     "upbeat"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
    "id": "c114",
    "kind": "normal",
    "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261227/c114.mp4",
@@ -299,9 +284,8 @@
    "ai_label": false
   }
  ],
- "exported_at": "2026-12-29T15:37:08.852018+00:00",
+ "exported_at": "2026-12-29T16:05:33.310650+00:00",
  "posted_kinds": {
-  "c059": "trial",
   "b001": "normal",
   "b010": "trial",
   "c080": "normal",
@@ -380,6 +364,7 @@
   "c077": "normal",
   "c118": "normal",
   "c095": "trial",
-  "c119": "trial"
+  "c119": "trial",
+  "c112": "normal"
  }
 }

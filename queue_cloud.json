@@ -179,21 +179,6 @@
  },
  "items": [
   {
-   "id": "c118",
-   "kind": "normal",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261228/c118.mp4",
-   "caption": "₹1,899 mein GoHigh Dream RGB strip: unboxing se ceiling glow tak 📦\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c118",
-   "audio": {
-    "query": "lofi",
-    "fallback_queries": [
-     "upbeat",
-     "hindi"
-    ]
-   },
-   "has_vo": false,
-   "ai_label": false
-  },
-  {
    "id": "c112",
    "kind": "normal",
    "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261227/c112.mp4",
@@ -239,30 +224,30 @@
    "ai_label": false
   },
   {
-   "id": "c095",
-   "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261217/c095.mp4",
-   "caption": "₹1,899 mein GoHigh Dream RGB strip: unboxing se glow tak 📦\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c095",
+   "id": "c125",
+   "kind": "normal",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261229/c125.mp4",
+   "caption": "Laptop band, light on 😌\n\nKaam ke baad aapka pehla kaam kya hota hai? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c125",
    "audio": {
-    "query": "piano",
+    "query": "lofi",
     "fallback_queries": [
-     "lofi",
-     "upbeat"
+     "dreamy",
+     "piano"
     ]
    },
    "has_vo": false,
    "ai_label": false
   },
   {
-   "id": "c119",
+   "id": "c126",
    "kind": "trial",
-   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261228/c119.mp4",
-   "caption": "Switch kahan hai iska? 😄 Phone mein.\n\nGhar mein sabse pehle kaun dhoondega? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c119",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261229/c126.mp4",
+   "caption": "Kitchen hai ya club? 😄 GoHigh Dream RGB strip.\n\nAaj khana kaun bana raha hai? 👇\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Dream RGB 5m – ₹1,899 (MRP ₹3,599)\nRGB · App control · No wiring needed\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: c126",
    "audio": {
-    "query": "lofi",
+    "query": "upbeat",
     "fallback_queries": [
-     "upbeat",
-     "dreamy"
+     "hindi",
+     "phonk slowed"
     ]
    },
    "has_vo": false,
@@ -297,13 +282,25 @@
    },
    "has_vo": false,
    "ai_label": false
+  },
+  {
+   "id": "k044",
+   "kind": "trial",
+   "video_url": "https://github.com/gohighplus-pixel/gohigh-reels/releases/download/loop-20261223/k044-v2.mp4",
+   "caption": "POV: your gaming setup at night\n\n🎥 Opening clip: @i_create__1 (used with permission). Everything after it is GoHigh Wonder RGBIC.\n\n🛒 Order: link in bio, or WhatsApp +91 63666 62474\nGoHigh Wonder RGBIC 5m – ₹2,999 (MRP ₹6,899)\nRGBIC · App control · Music sync · Plug & play\n\n#ledstriplights #rgbic #rgbiclights #ledlights #roomdecor #homedecorindia #roommakeover #smarthomeindia #gamingsetupindia #gohigh\n\nref: k044",
+   "audio": {
+    "query": "lofi",
+    "fallback_queries": [
+     "phonk slowed",
+     "upbeat"
+    ]
+   },
+   "has_vo": false,
+   "ai_label": false
   }
  ],
- "exported_at": "2026-12-28T15:35:34.980592+00:00",
+ "exported_at": "2026-12-29T15:37:08.852018+00:00",
  "posted_kinds": {
-  "c028": "normal",
-  "b006": "trial",
-  "b003": "normal",
   "c059": "trial",
   "b001": "normal",
   "b010": "trial",
@@ -380,6 +377,9 @@
   "c113": "trial",
   "c116": "trial",
   "c100": "normal",
-  "c077": "normal"
+  "c077": "normal",
+  "c118": "normal",
+  "c095": "trial",
+  "c119": "trial"
  }
 }
